@@ -1,0 +1,55 @@
+Md Umar Sharif 575-418-9053 | asifbinzia@gmail.com
+https://www.linkedin.com/in/mdumarsharif https://github.com/asifumar
+https://scholar.google.com/citations?user=c7lLsGAAAAAJ&hl=en&oi=sra
+EDUCATION
+New Mexico Institute of Mining & Technology Master of Science in Computer Science North South University Bachelor of Science in Computer Science EXPERIENCE
+August 2017 - May 2020
+Socorro, NM, USA
+January 2011 - December 2015
+Dhaka, Bangladesh
+Software Engineer II July 2020 - Present
+National Radio Astronomy Observatory Albuquerque, NM, USA
+• Implemented an alert system in CBE (Correlator Backend) that checks and generates email
+alerts if subbands have a higher fraction of missing data lag frames than the given threshold.[C,
+Python, smtplib, MIMEMultipart, XML]
+• Developed feature in CBE to calculate actual duration of each antenna visibility integration dur-
+ing time averaging and WIDAR RFI Blanking and organize and write them in terms of baseband,
+baseline, spectral window, polarization etc. in Binary Data Files.[C, Python, MPI]
+• Designed and added a new event handling mechanism in CBE which prevented frequent memory
+overloading during VLA Sky Survey observation.
+• Troubleshooted and fixed issues and bugs including new script process startup issue causing a
+crash every 60 operation hours on average, MPI process startup issue during multiple subarrays
+and rapid configuration change script runs which used to cause on average 30% of total data to
+be missed.
+• Engineered a cybersecurity architecture for NgVLA’s online subsystems overseeing observation
+and control functions, incorporating Purdue and Zero Trust security models. Strategically parti-
+tioned critical modules with firewalls and IDMZs to support IoT integration, balancing top-tier
+security with eﬃcient communication. Formulated a security framework aligned with current
+security benchmarks for ensured protection and compliance.”
+Research Assistant August 2018 - May 2020
+New Mexico Institute of Mining & Technology Socorro, NM, USA
+• Developed an ontology for smart grid privacy management system facilitating flawless communi-
+cation between the entities and integrated user-centric privacy management. Implemented the
+ontology using XML and OWL.
+• Designed a privacy attribute rating and privacy risk calculation system allowing users to classify
+and control sharing of personal information based on priority levels and preserve data privacy.
+Software Engineer 2016 - 2017
+Softdro Bangladesh Dhaka, Bangladesh
+• Executed analysis of client requirement specifications for an E-Commerce platform, participated
+in designing the platform with UML diagram, database and system architecture design in an agile
+development environment as part of a team.
+• Developed an E-Commerce web application by implementing inventory management and shop-
+ping cart which increased business growth by 250% in 6 months. Increased operation eﬃciency
+by 30% by implementing an online payment processor system based on Stripe.[Python, Django,
+JavaScript, Bootstrap, MySQL]
+• Provided technical support to customers and added features to application to support their
+requirements.
+PROJECTS
+• Phishing website detection: Built classification models for imrpoving accuracy in phishing
+website detection. Optimized the models through feature selection and feature extraction. Im-
+proved the accuracy to 96% with higher precision and recall than any existing model. [Python,
+Scikit-learn, Pandas and Matplotlib]
+• Agradut: Developed a blogging website that allows users to create and update blog posts.
+[Spring, Bootstrap, SQLite, Javascript]
+• Serve Bangladesh Society: Developed components of a web portal for a charity organization
+that helped them to reach a broader audience. [Symfony2, Bootstrap, JavaScript, MySQL]

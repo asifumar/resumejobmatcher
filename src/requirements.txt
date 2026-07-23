@@ -1,0 +1,6 @@
+pandas
+langchain-core
+langchain-community
+langchain-ollama
+fastembed
+faiss-cpu
